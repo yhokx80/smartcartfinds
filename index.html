@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Cart Finds — Curated Amazon Problem-Solvers</title>
+<meta name="description" content="Smart Cart Finds: hand-picked Amazon finds that solve everyday problems. As an Amazon Associate I earn from qualifying purchases.">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%92%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#0f172a; --muted:#5b6577;
+    --line:#e5e8ee; --accent:#ff9900; --accent-dark:#e88a00;
+    --navy:#0f172a; --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{width:100%; max-width:560px; margin:0 auto; padding:0 16px 40px}
+
+  /* Header */
+  header.hero{
+    background:radial-gradient(120% 120% at 50% 0%, #1e293b 0%, #0f172a 60%);
+    color:#fff; padding:28px 20px 26px; text-align:center;
+    border-radius:0 0 28px 28px;
+  }
+  .brand{display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#ffd166; margin-bottom:8px}
+  .brand svg{width:16px; height:16px}
+  header.hero h1{margin:0; font-size:30px; line-height:1.1; letter-spacing:-.02em; font-weight:800}
+  header.hero p.sub{margin:8px 0 0; font-size:15px; color:#cbd5e1; font-weight:500}
+  .disclosure{
+    margin:16px auto 0; max-width:440px; font-size:11.5px; line-height:1.45; color:#cbd5e1;
+    background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14);
+    border-radius:12px; padding:8px 12px;
+  }
+  .disclosure a{color:#ffd166; text-decoration:underline}
+
+  /* Section heading */
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; margin:24px 4px 12px}
+  .section-head h2{margin:0; font-size:17px; font-weight:800; letter-spacing:-.01em}
+  .section-head span{font-size:12px; color:var(--muted)}
+
+  /* Product card */
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    overflow:hidden; box-shadow:0 6px 20px rgba(15,23,42,.06); margin-bottom:18px;
+  }
+  .card .media{position:relative; background:#fff; display:flex; align-items:center; justify-content:center; aspect-ratio:4/3; overflow:hidden; border-bottom:1px solid var(--line)}
+  .card .media img{width:100%; height:100%; object-fit:contain; padding:14px; display:block}
+  .badge{
+    position:absolute; top:12px; left:12px; background:var(--navy); color:#fff;
+    font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+    padding:5px 10px; border-radius:999px;
+  }
+  .badge.hot{background:#dc2626}
+  .card .body{padding:16px 18px 18px}
+  .card h3{margin:0; font-size:19px; line-height:1.25; font-weight:800; letter-spacing:-.01em}
+  .card .tagline{margin:6px 0 0; font-size:14px; color:var(--muted)}
+  .price-row{display:flex; align-items:baseline; gap:8px; margin-top:10px; flex-wrap:wrap}
+  .price{font-size:24px; font-weight:800; letter-spacing:-.02em}
+  .price-note{font-size:12.5px; color:var(--muted)}
+  .bullets{list-style:none; margin:12px 0 0; padding:0; display:grid; gap:6px}
+  .bullets li{font-size:13.5px; color:#334155; display:flex; gap:8px; align-items:flex-start}
+  .bullets li::before{content:"✓"; color:#16a34a; font-weight:800; flex:none}
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    margin-top:16px; width:100%; min-height:52px; padding:12px 16px;
+    background:var(--accent); color:#111; font-size:16px; font-weight:800; text-decoration:none;
+    border-radius:14px; border-bottom:3px solid var(--accent-dark);
+    transition:transform .06s ease, filter .15s ease;
+  }
+  .btn:active{transform:translateY(1px); border-bottom-width:2px}
+  @media (hover:hover){ .btn:hover{filter:brightness(1.04)} }
+  .btn svg{width:18px; height:18px; flex:none}
+  .fineprint{margin:8px 2px 0; font-size:11px; color:#8a93a3; text-align:center}
+
+  footer{margin-top:28px; text-align:center; font-size:11.5px; color:var(--muted); line-height:1.6}
+  footer .rule{height:1px; background:var(--line); margin:0 0 16px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+    Smart Cart Finds
+  </div>
+  <h1>Curated Amazon<br>Problem-Solvers</h1>
+  <p class="sub">Hand-picked finds that fix everyday annoyances.</p>
+  <p class="disclosure">As an Amazon Associate I earn from qualifying purchases. Links on this page are affiliate links — if you buy through them, we may earn a commission at no extra cost to you.</p>
+</header>
+
+<main class="wrap">
+
+  <div class="section-head">
+    <h2>Featured Finds</h2>
+    <span>Newest first</span>
+  </div>
+
+  <!-- Product 2: Fullstar -->
+  <article class="card">
+    <div class="media">
+      <span class="badge hot">Kitchen Favorite</span>
+      <img src="images/fullstar-chopper.jpg" alt="Fullstar Pro Original Vegetable Chopper &amp; Spiralizer with interchangeable dicer blades and spiralizer attachments" width="1000" height="1000" loading="eager">
+    </div>
+    <div class="body">
+      <h3>Fullstar Pro Original Vegetable Chopper &amp; Spiralizer</h3>
+      <p class="tagline">Dice, spiralize, and slice veggies in one press — straight into the container.</p>
+      <div class="price-row">
+        <span class="price">$24.99</span>
+        <span class="price-note">4.5★ · 120,000+ ratings</span>
+      </div>
+      <ul class="bullets">
+        <li>One-press dicing replaces the knife and cutting board</li>
+        <li>4 interchangeable blades: fine dice, medium dice, spiralizer, ribbon</li>
+        <li>Dishwasher safe — catch container and lid come apart fast</li>
+      </ul>
+      <a class="btn" href="https://link.amazon/B04MXXYiv" target="_blank" rel="nofollow sponsored noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        Shop on Amazon
+      </a>
+      <p class="fineprint">Opens Amazon.com · Price checked Dec 2026</p>
+    </div>
+  </article>
+
+  <!-- Product 1: Drop Stop -->
+  <article class="card">
+    <div class="media">
+      <span class="badge">Car Problem-Solver</span>
+      <img src="images/drop-stop-gap-filler.jpg" alt="Drop Stop Car Seat Gap Filler 2-pack — two gap fillers with seat belt slot and dash stickers" width="1200" height="695" loading="lazy">
+    </div>
+    <div class="body">
+      <h3>Drop Stop Car Seat Gap Filler (2-Pack)</h3>
+      <p class="tagline">Seals the gap between your car seat and center console so phones and keys never fall through.</p>
+      <div class="price-row">
+        <span class="price-note">2-Pack · 4.6★ · 75,000+ ratings</span>
+      </div>
+      <ul class="bullets">
+        <li>Stops phones, coins, and keys from vanishing between the seats</li>
+        <li>Moves with your seat and fits around the seat belt buckle</li>
+        <li>Universal fit for most vehicles — driver and passenger side included</li>
+      </ul>
+      <a class="btn" href="https://amzn.to/4BzKu2V" target="_blank" rel="nofollow sponsored noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        Shop on Amazon
+      </a>
+      <p class="fineprint">Opens Amazon.com</p>
+    </div>
+  </article>
+
+  <footer>
+    <div class="rule"></div>
+    <p>As an Amazon Associate I earn from qualifying purchases.<br>
+    Product prices and availability are accurate as of the date/time indicated and are subject to change.<br>
+    © 2026 Smart Cart Finds</p>
+  </footer>
+
+</main>
+</body>
+</html>
