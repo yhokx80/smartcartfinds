@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://yhokx80.github.io/smartcartfinds/sitemap.xml
